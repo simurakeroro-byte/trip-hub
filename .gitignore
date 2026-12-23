@@ -1,0 +1,5 @@
+# Only track the empty application and documentation by default.
+*
+!/.gitignore
+!/index.html
+!/README.md
